@@ -1,0 +1,15 @@
+{
+  "coisometry_fro": 3.9212196236179353e-16,
+  "dihedral_reflection_invariance_fro": 0.0,
+  "dihedral_rotation_invariance_fro": 0.0,
+  "initial_projector_fro": 2.9816270778301657e-16,
+  "initial_projector_rank": 2,
+  "norm_a_hat": 4.999999999999998,
+  "projector_hermiticity_fro": 0.0,
+  "projector_idempotency_fro": 1.3877787807814457e-16,
+  "ratio_a_to_b": 3.3333333333333326,
+  "sum_norm_b_hat": 1.4999999999999998,
+  "trace_identity_a": 8.881784197001252e-16,
+  "trace_identity_b": 1.1102230246251565e-16,
+  "trace_identity_cross": 2.77570678681119e-16
+}

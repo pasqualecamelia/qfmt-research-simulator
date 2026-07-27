@@ -1,0 +1,14 @@
+[
+  {
+    "condition_number": "4701618414409842102.5",
+    "decimal_digits": 40,
+    "max_singular_value": "3.1534107357327712851",
+    "min_singular_value": "6.7070750064870898578e-19"
+  },
+  {
+    "condition_number": "4701618414409842102.50380012447",
+    "decimal_digits": 60,
+    "max_singular_value": "3.1534107357327712851041566779",
+    "min_singular_value": "6.70707500648708985780576131049e-19"
+  }
+]

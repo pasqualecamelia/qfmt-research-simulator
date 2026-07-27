@@ -1,0 +1,12 @@
+{
+  "commuting_control": {
+    "commutator_fro": 0.0,
+    "order_difference_mean": 0.0,
+    "order_difference_std": 0.0
+  },
+  "fibonacci_braid": {
+    "commutator_fro": 1.7989074399478675,
+    "order_difference_mean": 1.272019649514069,
+    "order_difference_std": 2.868826546743875e-16
+  }
+}

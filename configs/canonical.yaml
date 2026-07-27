@@ -1,0 +1,27 @@
+seed: 20260623
+model:
+  N: 10
+  r: 5
+inverse:
+  rcond_values: [1.0e-8, 1.0e-10, 1.0e-12, 1.0e-14, 1.0e-16, 1.0e-18]
+precision:
+  decimal_digits: [50, 80, 120]
+benchmarks:
+  replicates: 250
+  snr_db: [40, 30, 20, 10, 5, 0, -5]
+  bootstrap_samples: 10000
+topology:
+  samples_per_class: 1000
+  noise_std: 0.02
+  folds: 5
+  repeats: 10
+  permutations: 1000
+  bootstrap_samples: 5000
+noise:
+  depolarizing_probabilities: [0.0, 0.001, 0.01, 0.05, 0.1]
+  phase_standard_deviations: [0.0, 0.001, 0.01, 0.05, 0.1]
+  samples: 5000
+quantum:
+  qubits: 4
+  try_qiskit: true
+  optimization_level: 3

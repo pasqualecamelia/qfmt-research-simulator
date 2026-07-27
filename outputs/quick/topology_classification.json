@@ -1,0 +1,22 @@
+{
+  "DFT": {
+    "auc": 0.99984375,
+    "auc_ci_high": 1.0,
+    "auc_ci_low": 0.9990618364418938,
+    "bootstrap_samples": 200,
+    "features": 7,
+    "permutation_p_value": 0.047619047619047616,
+    "permutations": 20,
+    "samples": 160
+  },
+  "FMT": {
+    "auc": 0.9093749999999999,
+    "auc_ci_high": 0.9587478268154864,
+    "auc_ci_low": 0.8466237930073778,
+    "bootstrap_samples": 200,
+    "features": 7,
+    "permutation_p_value": 0.047619047619047616,
+    "permutations": 20,
+    "samples": 160
+  }
+}

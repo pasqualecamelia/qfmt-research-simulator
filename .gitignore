@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Test and type caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local runs. outputs/quick is a committed reference set, regenerated only at
+# release tags; anything else produced by a local run stays untracked.
+outputs/quick_local/
+outputs/canonical/
+certification.json
+*.log
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store

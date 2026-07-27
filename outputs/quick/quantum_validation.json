@@ -1,0 +1,10 @@
+{
+  "beta": 3.1534107357327703,
+  "block_recovery_fro": 0.0,
+  "block_unitarity_fro": 7.72797408191632e-15,
+  "embedded_dimension": 16,
+  "embedded_unitarity_fro": 2.470013322819567e-15,
+  "postselection_lower_bound": 7.259860187134038e-35,
+  "povm_completeness_fro": 2.46844659047542e-15,
+  "povm_min_eigenvalue": -2.257953117191748e-16
+}

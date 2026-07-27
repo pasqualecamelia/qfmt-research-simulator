@@ -1,0 +1,56 @@
+name: tests
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: pytest (py${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - run: python -m pip install --upgrade pip
+      - run: python -m pip install -e ".[dev]"
+      - run: pytest -q
+
+  gate:
+    name: reproducibility gate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: python -m pip install --upgrade pip
+      - run: python -m pip install -e ".[dev]"
+      # Certified multiprecision values plus the environment-independent
+      # invariants of the polar factor. The individual double-precision
+      # deviations are NOT reproducible across BLAS builds and are not asserted.
+      - name: certify (mpmath, 40 digits)
+        run: python tools/certify_precision.py --digits 40 --json certification.json
+      - name: build verifier
+        run: python verify_build.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: certification-json
+          path: certification.json
+          if-no-files-found: error

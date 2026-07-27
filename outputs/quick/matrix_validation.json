@@ -1,0 +1,28 @@
+{
+  "condition_number": 1.482934276694381e+17,
+  "double_precision_note": "condition number above 1e12: min_singular_value and condition_number are double-precision artefacts, not the values of the exact matrix; use precision.certify_polar",
+  "frobenius_unitarity_defect": 9.427950581389256,
+  "gram_eigenvalues": [
+    -1.1562928597927418e-15,
+    -2.6811765914969017e-16,
+    -3.6110131483287953e-17,
+    1.8650784949559513e-16,
+    3.133815730046715e-16,
+    2.1258429078982293e-12,
+    1.493582241194359e-08,
+    4.791376906194673e-05,
+    0.055952803058291145,
+    9.943999268234698
+  ],
+  "gram_hermiticity_defect": 8.568461716978947e-16,
+  "max_singular_value": 3.1534107357327703,
+  "min_singular_value": 2.1264669549361685e-17,
+  "name": "F_phi",
+  "numerical_rank": 8,
+  "rank_tolerance": 7.001978409821353e-15,
+  "shape": [
+    10,
+    10
+  ],
+  "spectral_unitarity_defect": 8.943999268234698
+}

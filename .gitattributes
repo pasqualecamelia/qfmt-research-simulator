@@ -1,0 +1,10 @@
+* text=auto eol=lf
+
+*.png binary
+*.pdf binary
+*.npz binary
+*.zip binary
+
+# The pipeline writes CSV with the csv module (CRLF by default); keep them
+# byte-stable so that regenerating outputs does not produce phantom diffs.
+*.csv -text

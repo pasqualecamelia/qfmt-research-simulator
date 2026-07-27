@@ -1,0 +1,36 @@
+name: release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --upgrade pip
+      - run: python -m pip install -e ".[dev]"
+
+      # Nothing is published unless the full gate passes on the tagged tree.
+      - run: pytest -q
+      - run: python tools/certify_precision.py --digits 40 60 80 100 120 --json certification.json
+      - run: python verify_build.py
+
+      - name: build the release archive and its checksum
+        run: make dist
+
+      - name: attach archive, checksum and certification to the release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/*.zip
+            dist/SHA256SUMS.txt
+            certification.json
+          generate_release_notes: true

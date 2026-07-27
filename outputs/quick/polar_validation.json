@@ -1,0 +1,8 @@
+{
+  "positive_hermiticity_defect": 3.759814565440857e-16,
+  "positive_min_eigenvalue": -4.24134606812056e-18,
+  "reconstruction_frobenius_relative_error": 6.832864157874851e-16,
+  "reconstruction_spectral_relative_error": 6.372533579890624e-16,
+  "unitary_frobenius_defect": 2.487229749423423e-15,
+  "unitary_spectral_defect": 1.408638139952153e-15
+}

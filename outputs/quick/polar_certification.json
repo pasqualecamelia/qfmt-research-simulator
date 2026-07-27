@@ -1,0 +1,36 @@
+{
+  "coisometry_defect_mp": "1.12475e-60",
+  "condition_number": "4.70161841441e+18",
+  "construction_perturbation_fro": 3.642919299551295e-16,
+  "decimal_digits": 60,
+  "double_coisometry_defect": 3.9212196236179353e-16,
+  "double_condition_number": 1.4829342766943814e+17,
+  "double_pchi_deviation_fro": 0.3905190307808936,
+  "double_polar_deviation_fro": 1.695590146381534,
+  "double_polar_deviation_on_retained_fro": 8.736982993416609e-11,
+  "double_sigma_min": 2.1264669549361682e-17,
+  "effective_rank_by_absolute_tolerance": {
+    "1e-04": 4,
+    "1e-06": 5,
+    "1e-08": 6,
+    "1e-10": 6,
+    "1e-12": 7
+  },
+  "idempotency_defect_mp": "1.18142e-60",
+  "note": "sigma_min and the condition number are NOT resolved in double precision, and the double-precision polar factor is not the polar factor of the exact frame: the deviation is O(1) and construction-dependent. The coisometry identities hold for any unitary and are therefore unaffected.",
+  "perturbation_bound": 1086.2915044271488,
+  "sigma": [
+    "3.15341073573277129",
+    "0.236543448563453703",
+    "0.00692197725090342654",
+    "0.000122212202422924162",
+    "1.45816301603376537e-6",
+    "1.21664945893214843e-8",
+    "7.05968450353926807e-11",
+    "2.72986665959852471e-13",
+    "6.34310565000552641e-16",
+    "6.70707500648708986e-19"
+  ],
+  "sigma_max": "3.1534107357327712851",
+  "sigma_min": "6.707075006487e-19"
+}

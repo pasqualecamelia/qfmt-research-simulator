@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the associated Fibonacci--Mellin Transform paper."
+title: "QFMT Research Simulator"
+type: software
+authors:
+  - family-names: Camelia
+    given-names: Pasquale
+    orcid: "https://orcid.org/0009-0006-4779-4647"
+version: 0.3.0
+date-released: 2026-07-27
+license: CC-BY-NC-4.0
+keywords:
+  - Fibonacci-Mellin transform
+  - polar decomposition
+  - quantum signal processing
+  - reproducible research
+repository-code: "https://github.com/pasqualecamelia/qfmt-research-simulator"
+url: "https://github.com/pasqualecamelia/qfmt-research-simulator"

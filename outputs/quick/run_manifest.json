@@ -1,0 +1,89 @@
+{
+  "array_hashes": {
+    "F_phi": "6b319ef670811987ebf573121051025782cb2177472e77d6775d9dacb7f5cb15",
+    "R_chi": "55928dbd89d39492a3ec2e63388d788e1d9d9e0608fb874e73f643ee73f5f036",
+    "U_phi": "0ad9c2f6a57f7a52aa8bd4efc83b020640478d86e8e3a4459344464f07a9314c"
+  },
+  "config": {
+    "benchmarks": {
+      "bootstrap_samples": 500,
+      "replicates": 20,
+      "snr_db": [
+        40,
+        20,
+        10,
+        0
+      ]
+    },
+    "inverse": {
+      "rcond_values": [
+        1e-08,
+        1e-10,
+        1e-12,
+        1e-14,
+        1e-16
+      ]
+    },
+    "model": {
+      "N": 10,
+      "r": 5
+    },
+    "noise": {
+      "depolarizing_probabilities": [
+        0.0,
+        0.001,
+        0.01,
+        0.05,
+        0.1
+      ],
+      "phase_standard_deviations": [
+        0.0,
+        0.001,
+        0.01,
+        0.05,
+        0.1
+      ],
+      "samples": 200
+    },
+    "precision": {
+      "decimal_digits": [
+        40,
+        60
+      ]
+    },
+    "quantum": {
+      "optimization_level": 3,
+      "qubits": 4,
+      "try_qiskit": false
+    },
+    "seed": 20260623,
+    "topology": {
+      "bootstrap_samples": 200,
+      "folds": 4,
+      "noise_std": 0.02,
+      "permutations": 20,
+      "repeats": 2,
+      "samples_per_class": 80
+    }
+  },
+  "config_sha256": "94f060dac02975c78fd5c681d2121b8f64fc9846f066907df54739dc36718d40",
+  "git_revision": null,
+  "output_hashes": {
+    "qfmt_arrays.npz": "70978e681319549ef2248b3c90cdfafc6239f85ed6e15e9a342705b3c6ad445c"
+  },
+  "software_version": "0.1.0",
+  "summary": {
+    "N": 10,
+    "coisometry_fro": 3.9212196236179353e-16,
+    "fmt_condition_number_float64": 1.482934276694381e+17,
+    "halmos_unitarity_fro": 7.72797408191632e-15,
+    "phi": 1.618033988749895,
+    "polar_reconstruction_relative_error": 6.832864157874851e-16,
+    "r": 5,
+    "topology_auc_dft": 0.99984375,
+    "topology_auc_fmt": 0.9093749999999999,
+    "topology_permutation_p_dft": 0.047619047619047616,
+    "topology_permutation_p_fmt": 0.047619047619047616
+  },
+  "timestamp_utc": "2026-07-27T10:09:06.174314+00:00"
+}
