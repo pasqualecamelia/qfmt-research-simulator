@@ -1,0 +1,2 @@
+# R06 — Controlled manuscript integration
+Keep scientific code and manuscript revisions linked by commit SHA and artifact hashes. Identify authorized Overleaf project and exact source revision before edits. Prepare claim-to-evidence mapping and review proposed LaTeX diffs. Compile and inspect references, equations and figures in the target environment. Do not overwrite or publish manuscripts without approval. Keep unpublished artifacts private. Integration is a protocol only until connector access, project mapping and compilation are verified.

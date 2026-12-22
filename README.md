@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/branding/channels4_profile.jpg" alt="Pasquale Camelia scientific logo" width="144" />
+</p>
+
 # QFMT Research Simulator
 
 [![tests](https://github.com/pasqualecamelia/qfmt-research-simulator/actions/workflows/tests.yml/badge.svg)](https://github.com/pasqualecamelia/qfmt-research-simulator/actions/workflows/tests.yml)
